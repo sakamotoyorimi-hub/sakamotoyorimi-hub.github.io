@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="YORIMI'S OFFICE">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173D2E"/>
+      <stop offset="1" stop-color="#0A1F17"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4CE84"/>
+      <stop offset="1" stop-color="#C9912F"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="url(#gold)" stroke-width="5" opacity="0.45"/>
+  <path d="M296 116c-6 46-20 66-40 85-20 19-42 25-66 28" fill="none" stroke="url(#gold)" stroke-width="12" stroke-linecap="round" opacity="0.35"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="46" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M176 158 L256 264"/>
+    <path d="M336 158 L256 264"/>
+    <path d="M256 264 L256 368"/>
+  </g>
+  <rect x="204" y="392" width="104" height="9" rx="4.5" fill="#E9B95C" opacity="0.55"/>
+</svg>
