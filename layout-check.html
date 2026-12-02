@@ -11,7 +11,14 @@
 </style>
 </head>
 <body>
-  <div class="slot"><iframe id="phone" src="./index.html?frame=phone" width="390" height="844" title="phone"></iframe></div>
-  <div class="slot"><iframe id="tall" src="./index.html?frame=tall" width="390" height="1520" title="full"></iframe></div>
+  <div class="slot"><iframe id="phone" data-src="./index.html" src="about:blank" width="390" height="844" title="phone"></iframe></div>
+  <script>
+    (function(){
+      var t = Date.now();
+      document.querySelectorAll('iframe[data-src]').forEach(function(f){
+        f.src = f.getAttribute('data-src') + '?frame=' + t;
+      });
+    })();
+  </script>
 </body>
 </html>
